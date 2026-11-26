@@ -21,9 +21,6 @@ export const NAV_ITEMS: NavItem[] = [
   { id: 'contact', label: 'Contact Us' },
 ];
 
-const assetUrl = (path: string) =>
-  `${import.meta.env.BASE_URL}${path.replace(/^\/+/, '')}`;
-
 /**
  * Central team configuration.
  * Populate blank strings below when final team assets, email, and Instagram URL are ready.
@@ -35,9 +32,9 @@ export const TEAM_INFO = {
   organization: 'FIRST Tech Challenge (FTC)',
   location: 'Round Rock, Texas',
   foundingSeason: '2026-27',
-  logoUrl: assetUrl('assets/aistudio/FracturePFP_20256d95.jpg'),
+  logoUrl: '/assets/aistudio/FracturePFP_20256d95.jpg',
   teamPhotoUrl: '',
-  workshopPhotoUrl: assetUrl('assets/aistudio/FractureRobot_a4a3c498.jpg'),
+  workshopPhotoUrl: '/assets/aistudio/FractureRobot_a4a3c498.jpg',
   workshopPhotoCaption: 'League Meet 1 Robot in the Pit',
   intro:
     'Fracture is a student-led FIRST Tech Challenge (FTC) robotics team built on innovation, determination, and a passion for engineering. Originating from Quantum Core, we bring competitive experience and multiple finalist appearances. Beyond robotics, we aim to inspire future STEM leaders, engage our community through outreach, and foster creativity, teamwork, and continuous improvement. Through engineering and programming, we turn ambitious ideas into reality.',
@@ -72,14 +69,14 @@ export const TEAM_ROSTER: TeamMember[] = [
     name: 'Abdurrehman S',
     role: 'Business Lead',
     bio: 'Abdurrehman is a senior at Chaparral Star Academy in Austin, Texas. As Business Lead for Fracture #37687, he oversees engineering portfolio coordination, social media communications, and website management, while leading tournament photography and the development of team presentations.',
-    imageUrl: assetUrl('assets/aistudio/Thoughtful_Portrait_in_a_Tufted_Chair_21de0395.png'),
+    imageUrl: '/assets/aistudio/Thoughtful_Portrait_in_a_Tufted_Chair_21de0395.png',
   },
   {
     id: 'antonio-o',
     name: 'Antonio O',
     role: 'Coding Lead',
     bio: "Antonio is a senior at Chaparral Star Academy in Austin, Texas. He leads the development of the robot's autonomous and tele-operated systems. Working alongside Abrar, he ensures the robot's sensors are properly programmed, integrated, and functioning reliably. He utilizes software tools such as Pedro Pathing and Android Studio for robot programming and development.",
-    imageUrl: assetUrl('assets/aistudio/Antonio_49ce64a1.jpg'),
+    imageUrl: '/assets/aistudio/Antonio_49ce64a1.jpg',
     imagePositionClass: 'object-[50%_55%]',
   },
   {

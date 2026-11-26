@@ -2,20 +2,10 @@ import tailwindcss from '@tailwindcss/vite';
 import react from '@vitejs/plugin-react';
 import fs from 'fs';
 import path from 'path';
-import {fileURLToPath} from 'url';
 import {defineConfig} from 'vite';
 
-const rootDir = path.dirname(fileURLToPath(import.meta.url));
-
-export default defineConfig(({command}) => {
-  // Use relative './' for production builds so GitHub Pages works on any repo subpath,
-  // URL casing, or custom domain without 404s, while keeping '/' for dev server preview.
-  const base =
-    process.env.VITE_BASE_PATH ??
-    (command === 'build' ? './' : '/');
-
+export default defineConfig(() => {
   return {
-    base,
     plugins: [
       react(),
       tailwindcss(),
@@ -29,8 +19,8 @@ export default defineConfig(({command}) => {
           if (error) {
             return;
           }
-          const distDir = path.resolve(rootDir, 'dist');
-          const srcAssets = path.resolve(rootDir, 'src/assets');
+          const distDir = path.resolve(__dirname, 'dist');
+          const srcAssets = path.resolve(__dirname, 'src/assets');
           const distAssets = path.resolve(distDir, 'src/assets');
           if (fs.existsSync(distDir) && fs.existsSync(srcAssets)) {
             fs.cpSync(srcAssets, distAssets, {recursive: true, force: true});
@@ -40,7 +30,7 @@ export default defineConfig(({command}) => {
     ],
     resolve: {
       alias: {
-        '@': rootDir,
+        '@': path.resolve(__dirname, '.'),
       },
     },
     server: {
