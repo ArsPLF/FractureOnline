@@ -1,0 +1,6 @@
+{
+  "name": "Fracture — FTC Robotics",
+  "description": "Official website for Fracture, a FIRST Tech Challenge (FTC) robotics team based in Round Rock, Texas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
